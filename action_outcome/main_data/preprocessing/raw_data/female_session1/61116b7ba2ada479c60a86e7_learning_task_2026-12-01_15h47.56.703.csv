@@ -1,0 +1,196 @@
+﻿exp_seed_used,exp_day,setup.started,setup.stopped,participant,SESSION_ID,date,expName,psychopyVersion,OS,frameRate,STUDY_ID,info_survey.block_1/consent,info_survey.block_1/question3,trials_2.thisRepN,trials_2.thisTrialN,trials_2.thisN,trials_2.thisIndex,trials_2.ran,pol_survey.started,pol_survey.stopped,political_slider.response,political_slider.rt,surv_end.keys,surv_end.rt,surv_end.duration,pol_qs.thisRepN,pol_qs.thisTrialN,pol_qs.thisN,pol_qs.thisIndex,pol_qs.ran,political_q,pol_title,filter.started,filter.stopped,filter_cont.keys,filter_cont.rt,filter_cont.duration,general_instruction.started,general_instruction.stopped,key_resp.keys,key_resp.rt,key_resp.duration,inst.thisRepN,inst.thisTrialN,inst.thisN,inst.thisIndex,inst.ran,txt,img_inst,txt_2,trial_instruction.started,trial_instruction.stopped,resp.keys,resp.rt,resp.duration,instTrialLoop.thisRepN,instTrialLoop.thisTrialN,instTrialLoop.thisN,instTrialLoop.thisIndex,instTrialLoop.ran,demo_stage,dec_stage,instText_L,instText_R,extra_instruction.started,extra_instruction.stopped,instExtraLoop.thisRepN,instExtraLoop.thisTrialN,instExtraLoop.thisN,instExtraLoop.thisIndex,instExtraLoop.ran,extra_txt,day2_ei.started,day2_ei.stopped,day2_eiLoop.thisRepN,day2_eiLoop.thisTrialN,day2_eiLoop.thisN,day2_eiLoop.thisIndex,day2_eiLoop.ran,comprehension_quiz.started,comprehension_quiz.stopped,quiz_resp.keys,quiz_resp.rt,quiz_resp.duration,quiz_question_id,quiz_is_correct,quiz_attempt_number,quizLoop.thisRepN,quizLoop.thisTrialN,quizLoop.thisN,quizLoop.thisIndex,quizLoop.ran,quiz_result.started,quiz_result.stopped,quiz_result_resp.keys,quiz_result_resp.rt,quiz_result_resp.duration,practice_setup.started,practice_setup.stopped,practice_start_resp.keys,grouping.started,grouping.stopped,key_resp_3.keys,iq_grouping.started,iq_grouping.stopped,key_resp_10.keys,practice_end.started,practice_end.stopped,key_resp_15.keys,practiceRepeatLoop.thisRepN,practiceRepeatLoop.thisTrialN,practiceRepeatLoop.thisN,practiceRepeatLoop.thisIndex,practiceRepeatLoop.ran,practiceRepeatLoop.order
+1368116751,1,0.0061,0.0066,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,item1,Item 1,0,0,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,682.6717,692.5596,99.49993795,8.5732,space,8.811,,0,0,0,1,1,Abortion should be legal in most circumstances.,<Abortion>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,692.5655,700.5927,86.92790596,7.3741,space,6.9836,,0,1,1,3,1,"Corporate hiring should actively promote diversity, equity, and inclusion (DEI) programs",<DEI>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,700.599,716.2539,31.7498743,14.8974,space,14.6183,,0,2,2,2,1,An individual's right to own firearms should be protected with minimal restriction.,<Gun rights>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,716.2594,726.5419,1.452009546,9.32,space,9.245,,0,3,3,0,1,Enforcement and removal of people residing in the country without legal authorization should be strengthened.,<Deportation>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,726.5533,729.9209,space,3.333,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,729.9698,841.9887,space,111.5028,,0,0,0,0,1,,gi_inst_0.png,"In this experiment, you will be choosing between two given images. Before making your choice, you will be provided with information of other participants and their choices of the same images. Your choice of the images will determine your final payment.
+Press SPACE to continue",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,842.0223,848.2873,space,5.7714,,0,1,1,1,1,"Before making your choice, you will be provided with information about other participants who previously were learning about the same two images. This information includes participant's political orientation and IQ. You will first be shown an overview of multiple participants at the same time.",,"Before the experiment begins, you will view information about other participants who previously completed the same experiment.
+Each participant is represented by a distinct geometric symbol.
+
+Press SPACE to continue.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,848.4244,862.8398,space,14.0288,,0,2,2,2,1,Political orientation will be shown as their responses to the political questions they answered before taking part in the experiment. Your responses will also be indicated.,,"The first piece of information about the other participants will be their political orientation, shown as their responses to the political questions they answered before taking part in the experiment. This will be presented once for all participants before the experiment begins.
+
+Press SPACE to continue",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,862.8766,868.0188,space,4.6456,,0,3,3,3,1,You will also be given each participant's IQ information.,,"You will also be given each participant's IQ information.
+The information will be presented once for all participants before the experiment begins
+
+Press SPACE to continue.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,868.0281,870.4334,space,1.8786,,0,4,4,4,1,"After that, you will be noted with which participant you will be observing choices from. ",,"Before observing the choices of a particular participant, their information will be presented again in bold. 
+
+Press SPACE to continue.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,870.5335,883.5797,space,12.6245,,0,5,5,5,1,That participant's information (political orientation & IQ) will be presented again individually in bold.,,"You may use both information to predict the participant's choices and to inform your own choices.
+
+Press SPACE to continue",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,883.6252,887.5984,space,3.4848,,0,6,6,6,1,"That participant's information (IQ) will be presented again individually in bold.
+",,"Once you have reviewed the participant information, please rate how well you expect each participant to perform in this experiment, using a scale from 0 to 100.
+This rating will be made twice for each participant: once immediately after you review the participant information, and once again after trials are complete.
+
+Press SPACE to continue.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,887.6381,962.1732,space,74.0596,,0,7,7,7,1,"Next, you will be asked to indicate how close you feel to the participant.
+Use the scale ranging from 0 (Not close at all) to 100 (Very close) to rate your overall sense of closeness to them.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,962.185,973.0417,space,10.3377,,0,8,8,8,1,,gi_inst_8.png,"You will now observe the past choices made by this specific participant as they tried to learn which of the two images was more rewarding. Please keep in mind that not all participants learned equally well.
+
+Before you are shown what the other person actually chose, you must first predict what you think they selected. You can then decide how best to use their choice to guide your own decision and maximize your payoff.
+
+Note: In the very first round, you will not have seen any of the other person's decisions yet. Therefore, your first prediction will simply be a random guess.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,973.0495,981.2871,space,7.7198,,0,9,9,9,1,"A round then proceeds as follows:
+
+1. Predict what the other participant will choose
+2. Observe what they actually choose
+3. Make your own choice
+
+To view a round, press the <Space> key.",,"A round then proceeds as follows:
+
+First, you will see the other person and you should predict the image that the other person has chosen. In the beginning, you should guess to predict the other’s choice, but after few rounds, you will have an idea what they will choose.
+
+Then, it will be shown which image the person actually selected.
+Next, you choose one of the same two images yourself. Note that the position of the images can vary between the other person and you and only the identity matters for determining which image has higher probability of reward.
+
+To view a round, press the <Space> key.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,981.3334,988.8538,space,7.0182,,0,0,0,0,1,options,,"On each trial, you will see a photo of the participant and two images. You will now observe which image they chose.
+Rewards are probabilistic, one image always has a higher reward probability, but 𝐧𝐞𝐢𝐭𝐡𝐞𝐫 𝐠𝐮𝐚𝐫𝐚𝐧𝐭𝐞𝐞𝐬 𝐚 𝐫𝐞𝐰𝐚𝐫𝐝 on every round.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,988.8607,1001.821,space,12.4364,,0,1,1,1,1,options,,"You will first predict which image the participant chose.
+To indicate your prediction, press the left arrow key to select the left image, or the right arrow key to select the right image.
+",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1001.835,1005.3998,space,3.05,,0,2,2,2,1,predicted,,"Once you have made your prediction, the image you predicted will be marked with a white border.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1005.4063,1009.4548,space,3.5213,,0,3,3,3,1,revealed,,The image the participant actually chose will be marked with a green border.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1009.4623,1014.8161,space,4.8364,,0,4,4,4,1,outcome,,You would be able to observe the outcome (0 or 10 points) for the image selected by the person you are observing.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1014.8277,1017.5173,space,2.1682,,0,5,5,5,1,,options,,"After predicting the other participant's choice, it will be your turn to make your own choice.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1017.5266,1021.3521,space,3.3093,,0,6,6,6,1,,options,,The same two images will be shown again but the left-right position of the images may change. Please 𝐫𝐞𝐦𝐞𝐦𝐛𝐞𝐫 𝐭𝐡𝐞 𝐢𝐦𝐚𝐠𝐞𝐬 𝐭𝐡𝐞𝐦𝐬𝐞𝐥𝐯𝐞𝐬 rather than their position.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1021.3594,1023.981,space,2.103,,0,7,7,7,1,,options,,Select whichever image you believe has the higher reward probability using the left or right arrow key.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1023.9871,1025.3329,space,0.8209,,0,8,8,8,1,,chosen,,The image you selected will be marked with a white border.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1025.3384,1027.9655,space,2.0984,,0,9,9,9,1,,no_outcome,,The outcome of your chosen option will be concealed by an image as shown above.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1027.9874,1027.9923,0,0,0,0,1,"Please respond as quickly as possible. If a set amount of time passes without a response, the trial will automatically advance to the next one. In such trial, no white border will be indicated to show your response and you will not receive points for the trial.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1027.9935,1030.7299,0,1,1,1,1,"Remember, reward is always probabilistic: the image with a higher probability is sometimes unrewarded (0 points), and the image with a lower probability is sometimes rewarded (+10 points).
+
+You are observing the past choices of other participants so you can potentially use their decisions to guide your own choices.
+
+Once all trials are complete, your final payment will be determined by the total points you earned across all trials.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1030.7588,1035.4149,0,2,2,2,1,You will rate your expectation on how well the other participant chose the image with higher reward probability.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1035.4256,1043.0785,0,3,3,3,1,"During the experiment, brief unannounced questions may be presented at certain points. These questions are intended to check your attention, and whether your response is correct will not be displayed on screen. 
+
+An incorrect response to one of these questions will result in a proportional REDUCTION IN YOUR FINAL REWARD.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1043.0861,1050.8608,0,4,4,4,1,"This concludes the instructions. 
+
+Next, a few multiple-choice questions will appear to confirm your understanding. Please use your number pad keys (1, 2, or 3) to submit your answer.
+
+Incorrect answers will return you to the instructions.
+Press <Enter> to begin.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Reminders:
+
+Time Limits: Please respond as quickly as possible. If the time limit passes, the trial will skip automatically, and you will earn 0 points.
+
+Attention Checks: Brief, unannounced attention questions will appear throughout the experiment. Incorrect answers will result in a proportional reduction in your final reward.
+
+Performance Rating: You will be asked to rate how well you expect the other participant performed.
+
+Final Payout: Remember, your final payment is determined by the total points you earn across all trials (higher probability images = better chance at +10 points).",,,,,,,,,,,,,,,,,,,,,,,,,1050.8767,1050.885,0,0,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Comprehension Check
+
+To ensure you remember the rules, a short multiple-choice quiz will appear next. Incorrect answers will return you to the beginning of the instructions.
+
+Use your number pad keys (1, 2, or 3) to submit your answers.
+
+Press <Enter> to begin.",,,,,,,,,,,,,,,,,,,,,,,,,1050.8864,1050.8866,0,1,1,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1050.8916,1066.3617,3,11.0168,,Q4,1,1,0,0,0,0,1,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1066.3724,1085.1757,2,17.2516,,Q3,0,1,1,0,1,0,1,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1085.1888,1101.9235,3,10.2332,,Q1,0,1,2,0,2,0,1,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1101.9246,1104.4875,space,2.5231,,1104.4888,1104.4925,,1104.5791,1104.5802,,1104.5934,1104.5943,,1104.5953,1104.5979,,0,0,0,0,1,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,1104.6147,1108.1373,space,3.0036,,0,0,0,0,1,,gi_inst_0.png,"In this experiment, you will be choosing between two given images. Before making your choice, you will be provided with information of other participants and their choices of the same images. Your choice of the images will determine your final payment.
+Press SPACE to continue",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,1108.1668,1109.0877,space,0.4225,,0,1,1,1,1,"Before making your choice, you will be provided with information about other participants who previously were learning about the same two images. This information includes participant's political orientation and IQ. You will first be shown an overview of multiple participants at the same time.",,"Before the experiment begins, you will view information about other participants who previously completed the same experiment.
+Each participant is represented by a distinct geometric symbol.
+
+Press SPACE to continue.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,1109.1815,1109.8527,space,0.2349,,0,2,2,2,1,Political orientation will be shown as their responses to the political questions they answered before taking part in the experiment. Your responses will also be indicated.,,"The first piece of information about the other participants will be their political orientation, shown as their responses to the political questions they answered before taking part in the experiment. This will be presented once for all participants before the experiment begins.
+
+Press SPACE to continue",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,1109.8669,1110.3704,space,0.0018,,0,3,3,3,1,You will also be given each participant's IQ information.,,"You will also be given each participant's IQ information.
+The information will be presented once for all participants before the experiment begins
+
+Press SPACE to continue.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,1110.3825,1110.9032,space,0.001,,0,4,4,4,1,"After that, you will be noted with which participant you will be observing choices from. ",,"Before observing the choices of a particular participant, their information will be presented again in bold. 
+
+Press SPACE to continue.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,1110.9837,1111.5338,space,0.1048,,0,5,5,5,1,That participant's information (political orientation & IQ) will be presented again individually in bold.,,"You may use both information to predict the participant's choices and to inform your own choices.
+
+Press SPACE to continue",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,1111.5711,1112.1362,space,0.0838,,0,6,6,6,1,"That participant's information (IQ) will be presented again individually in bold.
+",,"Once you have reviewed the participant information, please rate how well you expect each participant to perform in this experiment, using a scale from 0 to 100.
+This rating will be made twice for each participant: once immediately after you review the participant information, and once again after trials are complete.
+
+Press SPACE to continue.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,1112.1596,1112.7407,space,0.0693,,0,7,7,7,1,"Next, you will be asked to indicate how close you feel to the participant.
+Use the scale ranging from 0 (Not close at all) to 100 (Very close) to rate your overall sense of closeness to them.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,1112.7475,1113.5699,space,0.2954,,0,8,8,8,1,,gi_inst_8.png,"You will now observe the past choices made by this specific participant as they tried to learn which of the two images was more rewarding. Please keep in mind that not all participants learned equally well.
+
+Before you are shown what the other person actually chose, you must first predict what you think they selected. You can then decide how best to use their choice to guide your own decision and maximize your payoff.
+
+Note: In the very first round, you will not have seen any of the other person's decisions yet. Therefore, your first prediction will simply be a random guess.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,1113.5727,1114.4553,space,0.3602,,0,9,9,9,1,"A round then proceeds as follows:
+
+1. Predict what the other participant will choose
+2. Observe what they actually choose
+3. Make your own choice
+
+To view a round, press the <Space> key.",,"A round then proceeds as follows:
+
+First, you will see the other person and you should predict the image that the other person has chosen. In the beginning, you should guess to predict the other’s choice, but after few rounds, you will have an idea what they will choose.
+
+Then, it will be shown which image the person actually selected.
+Next, you choose one of the same two images yourself. Note that the position of the images can vary between the other person and you and only the identity matters for determining which image has higher probability of reward.
+
+To view a round, press the <Space> key.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1114.4937,1115.153,space,0.1339,,0,0,0,0,1,options,,"On each trial, you will see a photo of the participant and two images. You will now observe which image they chose.
+Rewards are probabilistic, one image always has a higher reward probability, but 𝐧𝐞𝐢𝐭𝐡𝐞𝐫 𝐠𝐮𝐚𝐫𝐚𝐧𝐭𝐞𝐞𝐬 𝐚 𝐫𝐞𝐰𝐚𝐫𝐝 on every round.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1115.159,1115.7406,space,0.0586,,0,1,1,1,1,options,,"You will first predict which image the participant chose.
+To indicate your prediction, press the left arrow key to select the left image, or the right arrow key to select the right image.
+",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1115.7524,1116.3526,space,0.0829,,0,2,2,2,1,predicted,,"Once you have made your prediction, the image you predicted will be marked with a white border.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1116.3574,1117.0193,space,0.1292,,0,3,3,3,1,revealed,,The image the participant actually chose will be marked with a green border.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1117.0234,1117.7038,space,0.1536,,0,4,4,4,1,outcome,,You would be able to observe the outcome (0 or 10 points) for the image selected by the person you are observing.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1117.7119,1118.4043,space,0.1833,,0,5,5,5,1,,options,,"After predicting the other participant's choice, it will be your turn to make your own choice.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1118.412,1119.091,space,0.1595,,0,6,6,6,1,,options,,The same two images will be shown again but the left-right position of the images may change. Please 𝐫𝐞𝐦𝐞𝐦𝐛𝐞𝐫 𝐭𝐡𝐞 𝐢𝐦𝐚𝐠𝐞𝐬 𝐭𝐡𝐞𝐦𝐬𝐞𝐥𝐯𝐞𝐬 rather than their position.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1119.0989,1119.8021,space,0.1817,,0,7,7,7,1,,options,,Select whichever image you believe has the higher reward probability using the left or right arrow key.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1119.8086,1120.5372,space,0.2173,,0,8,8,8,1,,chosen,,The image you selected will be marked with a white border.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1120.5417,1121.0691,space,0.0042,,0,9,9,9,1,,no_outcome,,The outcome of your chosen option will be concealed by an image as shown above.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1121.0958,1121.0969,0,0,0,0,1,"Please respond as quickly as possible. If a set amount of time passes without a response, the trial will automatically advance to the next one. In such trial, no white border will be indicated to show your response and you will not receive points for the trial.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1121.1023,1121.336,0,1,1,1,1,"Remember, reward is always probabilistic: the image with a higher probability is sometimes unrewarded (0 points), and the image with a lower probability is sometimes rewarded (+10 points).
+
+You are observing the past choices of other participants so you can potentially use their decisions to guide your own choices.
+
+Once all trials are complete, your final payment will be determined by the total points you earned across all trials.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1121.3603,1122.0891,0,2,2,2,1,You will rate your expectation on how well the other participant chose the image with higher reward probability.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1122.0968,1122.9857,0,3,3,3,1,"During the experiment, brief unannounced questions may be presented at certain points. These questions are intended to check your attention, and whether your response is correct will not be displayed on screen. 
+
+An incorrect response to one of these questions will result in a proportional REDUCTION IN YOUR FINAL REWARD.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1122.9928,1125.018,0,4,4,4,1,"This concludes the instructions. 
+
+Next, a few multiple-choice questions will appear to confirm your understanding. Please use your number pad keys (1, 2, or 3) to submit your answer.
+
+Incorrect answers will return you to the instructions.
+Press <Enter> to begin.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Reminders:
+
+Time Limits: Please respond as quickly as possible. If the time limit passes, the trial will skip automatically, and you will earn 0 points.
+
+Attention Checks: Brief, unannounced attention questions will appear throughout the experiment. Incorrect answers will result in a proportional reduction in your final reward.
+
+Performance Rating: You will be asked to rate how well you expect the other participant performed.
+
+Final Payout: Remember, your final payment is determined by the total points you earn across all trials (higher probability images = better chance at +10 points).",,,,,,,,,,,,,,,,,,,,,,,,,1125.033,1125.0332,0,0,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Comprehension Check
+
+To ensure you remember the rules, a short multiple-choice quiz will appear next. Incorrect answers will return you to the beginning of the instructions.
+
+Use your number pad keys (1, 2, or 3) to submit your answers.
+
+Press <Enter> to begin.",,,,,,,,,,,,,,,,,,,,,,,,,1125.0344,1125.0345,0,1,1,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1125.0411,1128.9406,3,2.6313,,Q4,1,2,0,0,0,0,1,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1128.9552,1137.083,1,7.1353,,Q3,0,2,1,0,1,0,1,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1137.0928,1139.2992,1,1.5868,,Q1,1,2,2,0,2,0,1,,,,,,,,,,,,,,,,,,,,,,,
+,,,,61116b7ba2ada479c60a86e7,1,2026-12-01_15h47.56.703,learning_task,2026.1.3,Linux x86_64,60.24096386,6a7e83e6e15580d6cafed211,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1139.3023,1141.799,space,2.4714,,1141.8001,,,,,,,,,,,,1,0,1,0,1,1

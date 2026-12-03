@@ -1,0 +1,102 @@
+﻿exp_seed_used,exp_day,setup.started,setup.stopped,participant,SESSION_ID,date,expName,psychopyVersion,OS,frameRate,STUDY_ID,day2_survey.block_1/question4,day2_survey.block_1/question3,trials_3.thisRepN,trials_3.thisTrialN,trials_3.thisN,trials_3.thisIndex,trials_3.ran,pol_survey.started,pol_survey.stopped,political_slider.response,political_slider.rt,surv_end.keys,surv_end.rt,surv_end.duration,pol_qs.thisRepN,pol_qs.thisTrialN,pol_qs.thisN,pol_qs.thisIndex,pol_qs.ran,political_q,pol_title,filter.started,filter.stopped,filter_cont.keys,filter_cont.rt,filter_cont.duration,day2_instruction.started,day2_instruction.stopped,key_resp_14.keys,key_resp_14.rt,key_resp_14.duration,day_inst.thisRepN,day_inst.thisTrialN,day_inst.thisN,day_inst.thisIndex,day_inst.ran,txt,trial_instruction.started,trial_instruction.stopped,resp.keys,resp.rt,resp.duration,instTrialLoop.thisRepN,instTrialLoop.thisTrialN,instTrialLoop.thisN,instTrialLoop.thisIndex,instTrialLoop.ran,demo_stage,dec_stage,instText_L,instText_R,day2_ei.started,day2_ei.stopped,day2_eiLoop.thisRepN,day2_eiLoop.thisTrialN,day2_eiLoop.thisN,day2_eiLoop.thisIndex,day2_eiLoop.ran,comprehension_quiz.started,comprehension_quiz.stopped,quiz_resp.keys,quiz_resp.rt,quiz_resp.duration,quiz_question_id,quiz_is_correct,quiz_attempt_number,quizLoop.thisRepN,quizLoop.thisTrialN,quizLoop.thisN,quizLoop.thisIndex,quizLoop.ran,quiz_result.started,quiz_result.stopped,quiz_result_resp.keys,quiz_result_resp.rt,quiz_result_resp.duration,practice_setup.started,practice_setup.stopped,practice_start_resp.keys,grouping.started,grouping.stopped,key_resp_3.keys,iq_grouping.started,iq_grouping.stopped,key_resp_10.keys,practice_end.started,practice_end.stopped,key_resp_15.keys,practiceRepeatLoop.thisRepN,practiceRepeatLoop.thisTrialN,practiceRepeatLoop.thisN,practiceRepeatLoop.thisIndex,practiceRepeatLoop.ran,practiceRepeatLoop.order
+345133066,2,0.0089,0.0093,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,Item 1,Item 1,0,0,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,51.8117,63.1393,8.058595211,10.7443,space,10.2701,,0,0,0,2,1,An individual's right to own firearms should be protected with minimal restriction.,<Gun rights>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,63.1435,71.9046,100,7.7014,space,7.7222,,0,1,1,3,1,"Corporate hiring should actively promote diversity, equity, and inclusion (DEI) programs",<DEI>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,71.9079,77.3237,0,4.8376,space,4.3668,,0,2,2,0,1,Enforcement and removal of people residing in the country without legal authorization should be strengthened.,<Deportation>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,77.3265,83.1428,99.83281893,5.0448,space,4.7674,,0,3,3,1,1,Abortion should be legal in most circumstances.,<Abortion>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,83.1467,88.1382,space,4.9639,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,88.1627,159.7426,space,71.5548,,0,0,0,0,1,"Welcome back! Since you already know how this experiment works, here is a quick reminder of the rules before we begin:
+
+- Your Goal: Maximize your payoff by choosing the image with the higher probability of a reward (+10 points). Points convert to total payoff at the end (200 points = $1).
+
+- The Profiles: You will review past participants' profiles (Political Orientation and IQ). You will then be assigned to observe one specific participant and asked to rate how close you feel to them (0-100).
+
+- The Task: You will use the other participant's past choices to help guide your own. Remember that not all participants learned equally well.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,159.7432,165.9101,space,6.1514,,0,1,1,1,1,"A round then proceeds as follows:
+
+1. Predict what the other participant will choose
+2. Observe what they actually choose
+3. Make your own choice
+
+To view a round, press the <Space> key.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,165.939,177.0452,space,10.6059,,0,0,0,0,1,options,,"On each trial, you will see a photo of the participant and two images. You will now observe which image they chose.
+Rewards are probabilistic, one image always has a higher reward probability, but 𝐧𝐞𝐢𝐭𝐡𝐞𝐫 𝐠𝐮𝐚𝐫𝐚𝐧𝐭𝐞𝐞𝐬 𝐚 𝐫𝐞𝐰𝐚𝐫𝐝 on every round.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,177.0488,183.638,space,6.049,,0,1,1,1,1,options,,"You will first predict which image the participant chose.
+To indicate your prediction, press the left arrow key to select the left image, or the right arrow key to select the right image.
+",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,183.6426,187.8585,space,3.672,,0,2,2,2,1,predicted,,"Once you have made your prediction, the image you predicted will be marked with a white border.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,187.8616,190.1566,space,1.7531,,0,3,3,3,1,revealed,,The image the participant actually chose will be marked with a green border.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,190.1606,197.9478,space,7.2421,,0,4,4,4,1,outcome,,You would be able to observe the outcome (0 or 10 points) for the image selected by the person you are observing.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,197.9522,201.3942,space,2.9104,,0,5,5,5,1,,options,,"After predicting the other participant's choice, it will be your turn to make your own choice.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,201.3983,207.3637,space,5.431,,0,6,6,6,1,,options,,The same two images will be shown again but the left-right position of the images may change. Please 𝐫𝐞𝐦𝐞𝐦𝐛𝐞𝐫 𝐭𝐡𝐞 𝐢𝐦𝐚𝐠𝐞𝐬 𝐭𝐡𝐞𝐦𝐬𝐞𝐥𝐯𝐞𝐬 rather than their position.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,207.3678,213.1078,space,5.2068,,0,7,7,7,1,,options,,Select whichever image you believe has the higher reward probability using the left or right arrow key.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,213.1123,216.454,space,2.8049,,0,8,8,8,1,,chosen,,The image you selected will be marked with a white border.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,216.4577,218.851,space,1.8648,,0,9,9,9,1,,no_outcome,,The outcome of your chosen option will be concealed by an image as shown above.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Reminders:
+
+Time Limits: Please respond as quickly as possible. If the time limit passes, the trial will skip automatically, and you will earn 0 points.
+
+Attention Checks: Brief, unannounced attention questions will appear throughout the experiment. Incorrect answers will result in a proportional reduction in your final reward.
+
+Performance Rating: You will be asked to rate how well you expect the other participant performed.
+
+Final Payout: Remember, your final payment is determined by the total points you earn across all trials (higher probability images = better chance at +10 points).",,,,,,,,,,,,,,,218.862,218.8649,0,0,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Comprehension Check
+
+To ensure you remember the rules, a short multiple-choice quiz will appear next. Incorrect answers will return you to the beginning of the instructions.
+
+Use your number pad keys (1, 2, or 3) to submit your answers.
+
+Press <Enter> to begin.",,,,,,,,,,,,,,,218.8654,226.6931,0,1,1,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,226.6978,240.3798,2,10.777,,Q4,1,1,0,0,0,0,1,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,240.3848,254.3397,3,12.9281,,Q1,1,1,1,0,1,0,1,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,254.3458,279.4381,2,23.503,,Q3,0,1,2,0,2,0,1,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,279.4386,280.6369,space,1.1658,,280.6372,280.6393,,280.6972,280.6983,,280.709,280.7098,,280.7105,280.7123,,0,0,0,0,1,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,280.724,282.34,space,1.5904,,0,0,0,0,1,"Welcome back! Since you already know how this experiment works, here is a quick reminder of the rules before we begin:
+
+- Your Goal: Maximize your payoff by choosing the image with the higher probability of a reward (+10 points). Points convert to total payoff at the end (200 points = $1).
+
+- The Profiles: You will review past participants' profiles (Political Orientation and IQ). You will then be assigned to observe one specific participant and asked to rate how close you feel to them (0-100).
+
+- The Task: You will use the other participant's past choices to help guide your own. Remember that not all participants learned equally well.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,282.3405,283.4638,space,1.1002,,0,1,1,1,1,"A round then proceeds as follows:
+
+1. Predict what the other participant will choose
+2. Observe what they actually choose
+3. Make your own choice
+
+To view a round, press the <Space> key.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,283.4733,284.4083,space,0.4065,,0,0,0,0,1,options,,"On each trial, you will see a photo of the participant and two images. You will now observe which image they chose.
+Rewards are probabilistic, one image always has a higher reward probability, but 𝐧𝐞𝐢𝐭𝐡𝐞𝐫 𝐠𝐮𝐚𝐫𝐚𝐧𝐭𝐞𝐞𝐬 𝐚 𝐫𝐞𝐰𝐚𝐫𝐝 on every round.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,284.4123,285.4325,space,0.477,,0,1,1,1,1,options,,"You will first predict which image the participant chose.
+To indicate your prediction, press the left arrow key to select the left image, or the right arrow key to select the right image.
+",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,285.4373,286.4063,space,0.4363,,0,2,2,2,1,predicted,,"Once you have made your prediction, the image you predicted will be marked with a white border.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,286.4096,287.0557,space,0.1003,,0,3,3,3,1,revealed,,The image the participant actually chose will be marked with a green border.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,287.059,287.6301,space,0.0288,,0,4,4,4,1,outcome,,You would be able to observe the outcome (0 or 10 points) for the image selected by the person you are observing.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,287.6348,288.2549,space,0.0936,,0,5,5,5,1,,options,,"After predicting the other participant's choice, it will be your turn to make your own choice.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,288.2582,289.5527,space,0.7547,,0,6,6,6,1,,options,,The same two images will be shown again but the left-right position of the images may change. Please 𝐫𝐞𝐦𝐞𝐦𝐛𝐞𝐫 𝐭𝐡𝐞 𝐢𝐦𝐚𝐠𝐞𝐬 𝐭𝐡𝐞𝐦𝐬𝐞𝐥𝐯𝐞𝐬 rather than their position.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,289.5565,290.1026,space,0.004,,0,7,7,7,1,,options,,Select whichever image you believe has the higher reward probability using the left or right arrow key.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,290.1068,291.7253,space,1.0751,,0,8,8,8,1,,chosen,,The image you selected will be marked with a white border.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,291.7276,292.7241,space,0.4608,,0,9,9,9,1,,no_outcome,,The outcome of your chosen option will be concealed by an image as shown above.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Reminders:
+
+Time Limits: Please respond as quickly as possible. If the time limit passes, the trial will skip automatically, and you will earn 0 points.
+
+Attention Checks: Brief, unannounced attention questions will appear throughout the experiment. Incorrect answers will result in a proportional reduction in your final reward.
+
+Performance Rating: You will be asked to rate how well you expect the other participant performed.
+
+Final Payout: Remember, your final payment is determined by the total points you earn across all trials (higher probability images = better chance at +10 points).",,,,,,,,,,,,,,,292.7344,292.735,0,0,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Comprehension Check
+
+To ensure you remember the rules, a short multiple-choice quiz will appear next. Incorrect answers will return you to the beginning of the instructions.
+
+Use your number pad keys (1, 2, or 3) to submit your answers.
+
+Press <Enter> to begin.",,,,,,,,,,,,,,,292.7368,294.8968,0,1,1,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,294.9006,298.2687,2,2.3648,,Q4,1,2,0,0,0,0,1,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,298.2743,303.3881,2,4.3193,,Q1,1,2,1,0,1,0,1,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,303.3926,319.7217,1,8.43,,Q3,0,2,2,0,2,0,1,,,,,,,,,,,,,,,,,,,,,,,
+,,,,69c9e75144436a87aed63b67,2,2026-11-29_08h24.27.650,learning_task,2026.1.3,Win32,39.84063745,6a7e85840655ef0729d1b7a3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,319.7247,320.3959,space,0.6543,,320.3965,,,,,,,,,,,,1,0,1,0,1,1

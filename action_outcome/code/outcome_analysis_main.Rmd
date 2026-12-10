@@ -212,7 +212,7 @@ participant_quality_check <- raw_data %>%
 
 ## 2.2 Exclusion criteria
 
-Both sessions are required. Participants are excluded for attention accuracy \<70%, more than 5% of the planned 264 responses omitted (for both choice and prediction), mean accuracy ≤55%.
+Both sessions are required. Participants are excluded for attention accuracy \<70%, more than 5% of the planned 264 responses omitted (for both choice and prediction), mean accuracy ≤55%, or a number of main-phase trials different from the planned 264.
 
 ```{r exclusion}
 participant_exclusion_summary <- participant_quality_check %>%
@@ -222,8 +222,9 @@ participant_exclusion_summary <- participant_quality_check %>%
          excl_choice_omission = coalesce(choice_omission > omission_cutoff, TRUE),
          excl_pred_omission = coalesce(pred_omission > omission_cutoff, TRUE),
          excl_learning = coalesce(mean_accuracy <= learning_acc_max, TRUE),
+         excl_trial_count = coalesce(n_trials != n_main_trials, TRUE),
          excluded_choice = excl_session | excl_no_trials | excl_attention |
-           excl_choice_omission | excl_pred_omission | excl_learning,
+           excl_choice_omission | excl_pred_omission | excl_learning | excl_trial_count,
          excluded_prediction = excluded_choice)
 
 included_ids <- participant_exclusion_summary %>%
@@ -249,7 +250,8 @@ participant_exclusion_summary %>%
   summarise(attention = sum(excl_attention),
             choice_omissions = sum(excl_choice_omission),
             prediction_omissions = sum(excl_pred_omission),
-            learning = sum(excl_learning))
+            learning = sum(excl_learning),
+            trial_count = sum(excl_trial_count))
 
 participant_exclusion_summary %>%
   filter(excluded_choice | excluded_prediction) %>%
@@ -547,12 +549,12 @@ ggsave(file.path(figure_dir, "expectation_update.png"), plot = fig_expectation_u
 
 # 5. Choice learning model
 
-Trial-level logistic mixed model of choosing the high-probability option. Fixed effects: trial (centred), grouping, IQ, performance and all their interactions. Random effects: participant intercepts and trial slopes, and demonstrator-image intercepts.
+Trial-level logistic mixed model of choosing the high-probability option. Fixed effects: trial (centred), grouping, IQ, performance and all their interactions. Random effects: participant intercepts and trial slopes.
 
 ```{r choice-model}
 choice_model <- glmer(
   choice_correct ~ trial_c + grouping * iq * perf + trial_c * (grouping + iq + perf) +
-    (1 + trial_c | participant) + (1 | demo_img),
+    (1 + trial_c | participant),
   family    = "binomial",
   data      = trial_data,
   contrasts = list(grouping = "contr.sum", iq = "contr.sum", perf = "contr.sum"),
@@ -580,6 +582,37 @@ tibble(term       = rownames(choice_model_fixed),
 - `trial_c:grouping1`, `trial_c:iq1`: averaged over performance, half of the in − out (high − low) difference in learning slope.
 - `perf1`: half of the bad − superb difference in log-odds at trial 6, averaged over grouping and IQ.
 - `trial_c:grouping1:iq1`: averaged over performance, whether the in − out slope difference differs between high- and low-IQ demonstrators.
+
+## 5.1 Alternative random-effect structures
+
+Same model with by-participant slopes for grouping, IQ, performance and their three-way interaction (uncorrelated), and the same slopes with all trial interactions as fixed effects. Factors are coded as ±1 (in, high, bad = +1), which matches the sum coding above.
+
+```{r choice-model-random-structures}
+choice_slope_data <- trial_data %>%
+  mutate(grouping_c = if_else(grouping == "in", 1, -1),
+         iq_c       = if_else(iq == "high", 1, -1),
+         perf_c     = if_else(perf == "bad", 1, -1))
+
+choice_model_slopes <- glmer(
+  choice_correct ~ trial_c + grouping_c * iq_c * perf_c + trial_c * (grouping_c + iq_c + perf_c) +
+    (1 + trial_c + grouping_c + iq_c + perf_c + grouping_c:iq_c:perf_c || participant),
+  family  = "binomial",
+  data    = choice_slope_data,
+  control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 200000)))
+
+summary(choice_model_slopes)
+isSingular(choice_model_slopes)
+
+choice_model_slopes_full <- glmer(
+  choice_correct ~ trial_c * grouping_c * iq_c * perf_c +
+    (1 + trial_c + grouping_c + iq_c + perf_c + grouping_c:iq_c:perf_c || participant),
+  family  = "binomial",
+  data    = choice_slope_data,
+  control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 200000)))
+
+summary(choice_model_slopes_full)
+isSingular(choice_model_slopes_full)
+```
 
 # 6. Overall learning curve
 
@@ -1113,12 +1146,12 @@ summary(pairs(choice_perf_slopes), infer = c(TRUE, TRUE))
 
 # 11. Prediction model and figures
 
-Prediction accuracy is whether the participant correctly predicted the demonstrator's choice. The model includes trial × grouping × IQ × performance, with participant and demonstrator-image random intercepts.
+Prediction accuracy is whether the participant correctly predicted the demonstrator's choice. The model includes trial × grouping × IQ × performance, with participant random intercepts.
 
 ```{r prediction-model}
 prediction_model <- glmer(
   pred_correct ~ trial_c * grouping * iq * perf +
-    (1 | participant) + (1 | demo_img),
+    (1 | participant),
   family = "binomial", data = prediction_trial_data,
   contrasts = list(grouping = "contr.sum", iq = "contr.sum", perf = "contr.sum"),
   control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 200000)))
@@ -1296,6 +1329,35 @@ ggsave(file.path(figure_dir, "prediction_condition_curves_combined.png"), plot =
        width = 7.2, height = 4.2, units = "in", dpi = 300, bg = "white")
 ```
 
+## 11.4 Alternative random-effect structures
+
+Same model with a by-participant trial slope, and with uncorrelated by-participant slopes for trial, grouping, IQ, performance, trial × IQ and trial × performance. Factors are coded as ±1 (in, high, bad = +1), which matches the sum coding above.
+
+```{r prediction-model-random-structures}
+prediction_slope_data <- prediction_trial_data %>%
+  mutate(grouping_c = if_else(grouping == "in", 1, -1),
+         iq_c       = if_else(iq == "high", 1, -1),
+         perf_c     = if_else(perf == "bad", 1, -1))
+
+prediction_model_trial_slope <- glmer(
+  pred_correct ~ trial_c * grouping_c * iq_c * perf_c +
+    (1 + trial_c | participant),
+  family = "binomial", data = prediction_slope_data,
+  control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 200000)))
+
+summary(prediction_model_trial_slope)
+isSingular(prediction_model_trial_slope)
+
+prediction_model_slopes <- glmer(
+  pred_correct ~ trial_c * grouping_c * iq_c * perf_c +
+    (1 + trial_c + grouping_c + iq_c + perf_c + trial_c:iq_c + trial_c:perf_c || participant),
+  family = "binomial", data = prediction_slope_data,
+  control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 200000)))
+
+summary(prediction_model_slopes)
+isSingular(prediction_model_slopes)
+```
+
 # 12. Imitation in the first trial and first five trials
 
 Imitation means choosing the same option as the demonstrator. Trial 1 is raw trial 0; trials 1–5 are raw trials 0–4. These choices follow observed outcomes, including on trial 1.
@@ -1333,7 +1395,7 @@ first_five_trial_data <- trial_data %>%
 
 first_five_imitation_model <- glmer(
   imitated ~ early_trial_c * grouping * iq * perf +
-    (1 + early_trial_c | participant) + (1 | demo_img),
+    (1 + early_trial_c | participant),
   family = "binomial", data = first_five_trial_data,
   contrasts = list(grouping = "contr.sum", iq = "contr.sum", perf = "contr.sum"),
   control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 200000)))

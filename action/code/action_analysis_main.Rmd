@@ -257,6 +257,11 @@ demonstrator_data <- demonstrator_ratings %>%
   left_join(block_demo_accuracy, by = c("participant", "condition", "demo_img"))
 
 cat(n_distinct(trial_data$participant), "participants,", nrow(trial_data), "trials")
+
+# trial data after exclusions, read by action_glmm_models.Rmd
+write.csv(trial_data %>% select(participant, condition, grouping, iq, demo_img, trial_num, trial_c,
+                                choice_correct, pred_correct),
+          "../main_data/filtered_data/trial_data_after_exclusion.csv", row.names = FALSE)
 ```
 
 # 4. Manipulation checks

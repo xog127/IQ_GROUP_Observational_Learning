@@ -289,6 +289,14 @@ tibble(analysis = c("Choice and imitation", "Prediction"),
        participants = c(n_distinct(trial_data$participant),
                         n_distinct(prediction_trial_data$participant)),
        trials = c(nrow(trial_data), nrow(prediction_trial_data)))
+
+# trial data after exclusions, read by outcome_glmm_models.Rmd
+write.csv(trial_data %>% select(participant, block_id, grouping, iq, perf, demo_img, trial_num, trial_c,
+                                choice_correct, pred_correct),
+          "../main_data/filtered_data/trial_data_after_exclusion.csv", row.names = FALSE)
+write.csv(prediction_trial_data %>% select(participant, block_id, grouping, iq, perf, demo_img, trial_num, trial_c,
+                                           choice_correct, pred_correct),
+          "../main_data/filtered_data/prediction_trial_data_after_exclusion.csv", row.names = FALSE)
 ```
 
 # 4. Manipulation checks
